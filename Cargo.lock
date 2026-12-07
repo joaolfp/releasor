@@ -1454,9 +1454,9 @@ checksum = "ea6fc2961e4ef194dcbfe56bb845534d0dc8098940c7e5c012a258bfec6701bd"
 
 [[package]]
 name = "xx"
-version = "2.6.4"
+version = "2.7.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b83a7937883c84fa4db199fcab5be9adc1cb9bfdc2346ddc7d046143e2c28222"
+checksum = "9dffecf9a3f601e7543cc1acb575c7f93a252f084af000d08f7db49bca114da2"
 dependencies = [
  "duct",
  "filetime",
