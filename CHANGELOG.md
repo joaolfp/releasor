@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.0.3] - 2026-12-08
+
+### Dependency Updates
+
+- Update Rust crate xx to v2.7.0 ([#150](https://github.com/joaolfp/releasor/pull/150))
+- Update Rust crate xx to v2.6.4 ([#149](https://github.com/joaolfp/releasor/pull/149))
+- Update Rust to v1.100.1 ([#148](https://github.com/joaolfp/releasor/pull/148))
+
+
+
 ## [2.0.2] - 2026-11-15
 
 ### Bug Fixes
